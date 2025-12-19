@@ -1,0 +1,20 @@
+modules:
+  jira:projectPage:
+    - key: project-pit-crew-hello-world-project-page
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: project-pit-crew
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/6140eb20-61e9-4605-9264-9f2d1a8ab4d7
